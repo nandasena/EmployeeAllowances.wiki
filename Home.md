@@ -25,3 +25,8 @@ I am planning to use the Azure Docker service to deploy the API. Please find bel
 * Using the key vault configure the SQL connection string  in-app service  configuration
 
 **Now good to go** 👌
+
+**As long-term maintenance and following an agile process**
+
+* I will implement the Azure CI/CD build pipeline and release pipeline to automate deployments.
+
