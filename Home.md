@@ -1,12 +1,15 @@
 Welcome to the EmployeeAllowances wiki!
 
+**Deployment Plan**
 
-As I am planning to use Azure Docker service to deploy the  API I following  the action  points to complete the deployment 
-I create the Docker file from the VS Docker support
-I use Azure Cloud Shell to create the Docker image by cloning the git repo code base
- From the azure portal I create  the container registry 
-Need to build the  image by following  code
-Az acr build –image EmployeeAllowance/api:V1  --registry  EmployeeAllowance.azure.io  –file  EmployeeAllowance.API/Dockerfile
+I am planning to use the Azure Docker service to deploy the API. Please find below the action  points to complete the deployment 
+
+* I create the Docker file with VS Docker support.
+* I use Azure Cloud Shell to create the Docker image by cloning the git repo code base.
+* From the Azure portal I create the container registry with the relevant resource group.
+* Need to build the image by following the code
+ > `Az acr build –image EmployeeAllowance/api:V1  --registry  EmployeeAllowance.azure.io  –file  EmployeeAllowance.API/Dockerfile`
+
 After building this in azure cli  then image is available in the container registry 
 
 Try to access the containter registry from pc CLI
