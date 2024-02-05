@@ -23,4 +23,5 @@ I am planning to use the Azure Docker service to deploy the API. Please find bel
 * Need to add configuration for the deployment from the web app created from the app services _Eg:- Connection string, Upload file path_
 * To keep safe the production SQL server connection string I use Azure key vault.
 * Using the key vault configure the SQL connection string  in-app service  configuration
+
 **Now good to go** 👌
